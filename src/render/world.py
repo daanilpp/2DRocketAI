@@ -1,0 +1,1 @@
+#In pygame up its negative, and down its positive
